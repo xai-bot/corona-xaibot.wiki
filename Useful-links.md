@@ -1,0 +1,5 @@
+- Coronabot's Dialogflow page: [link](https://dialogflow.cloud.google.com/#/agent/coronabot-ywrydy/intents)
+- GCP Main Project page: [link](https://console.cloud.google.com/home/dashboard?project=coronabot-ywrydy&pli=1)
+- Google Analytics page: [link](https://analytics.google.com/analytics/web/provision/#/provision)
+- Google Cloud Functions page: [link](https://console.cloud.google.com/functions/list?project=coronabot-ywrydy)
+- Raw Logs destination: [link](https://console.cloud.google.com/logs/viewer?project=coronabot-ywrydy&minLogLevel=0&expandAll=false&timestamp=2020-04-05T17:45:43.026000000Z&customFacets=&limitCustomFacetWidth=true&dateRangeStart=2020-04-05T16:45:43.277Z&dateRangeEnd=2020-04-05T17:45:43.277Z&interval=PT1H&resource=gae_app)
